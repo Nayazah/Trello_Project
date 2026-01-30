@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="6" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-27T18:03:06 IST" name="Surefire suite" finished-at="2026-01-27T18:03:12 IST" duration-ms="6259">
+    <groups>
+    </groups>
+    <test started-at="2026-01-27T18:03:06 IST" name="Surefire test" finished-at="2026-01-27T18:03:12 IST" duration-ms="6259">
+      <class name="test.ConfigTest">
+        <test-method signature="Verifyconfigloaded()[pri:0, instance:test.ConfigTest@f58853c]" started-at="2026-01-27T18:03:12 IST" name="Verifyconfigloaded" finished-at="2026-01-27T18:03:12 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verifyconfigloaded -->
+      </class> <!-- test.ConfigTest -->
+      <class name="test.APIClientTest">
+        <test-method signature="VtestVdeletePost()[pri:0, instance:test.APIClientTest@1c9b0314]" started-at="2026-01-27T18:03:06 IST" name="VtestVdeletePost" finished-at="2026-01-27T18:03:08 IST" duration-ms="2379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VtestVdeletePost -->
+        <test-method signature="testGetPostbyID()[pri:0, instance:test.APIClientTest@1c9b0314]" started-at="2026-01-27T18:03:08 IST" name="testGetPostbyID" finished-at="2026-01-27T18:03:09 IST" duration-ms="1083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPostbyID -->
+        <test-method signature="testbyPost()[pri:0, instance:test.APIClientTest@1c9b0314]" started-at="2026-01-27T18:03:09 IST" name="testbyPost" finished-at="2026-01-27T18:03:11 IST" duration-ms="2208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testbyPost -->
+        <test-method signature="testupdatebyPUT()[pri:0, instance:test.APIClientTest@1c9b0314]" started-at="2026-01-27T18:03:11 IST" name="testupdatebyPUT" finished-at="2026-01-27T18:03:12 IST" duration-ms="525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testupdatebyPUT -->
+      </class> <!-- test.APIClientTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
